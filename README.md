@@ -1,7 +1,7 @@
 ### Hi there 👋
 
-- 🌱 I’m currently learning AWS and Docker!
-- 👯 I’m looking to collaborate on projects using React and MongoDB! 
+- 🔭 Full-stack engineer working with React, TypeScript, Node.js, and PostgreSQL
+- ☁️ AWS Certified Solutions Architect, Associate
 - 😄 Pronouns: he/him
 - 💬 Ask me about volleyball, snowboarding, or tennis!
 
