@@ -5,9 +5,9 @@
 - 😄 Pronouns: he/him
 - 💬 Ask me about volleyball, snowboarding, or tennis!
 
-[![Takara's GitHub Stats](https://github-readme-stats.vercel.app/api/?username=truont2&count_private=true&theme=tokyonight&show_icons=true)]()
+[![Takara's GitHub Stats](https://github-stats-extended.vercel.app/api/?username=truont2&count_private=true&theme=tokyonight&show_icons=true)]()
 
-[![My GitHub Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=truont2&show_icons=true&layout=compact&theme=tokyonight)]()
+[![My GitHub Language Stats](https://github-stats-extended.vercel.app/api/top-langs/?username=truont2&show_icons=true&layout=compact&theme=tokyonight)]()
 <!--
 **truont2/truont2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
